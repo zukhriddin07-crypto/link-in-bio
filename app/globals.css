@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-hover: 0 0% 96%;
+    --border: 240 5.9% 90%;
+    --primary: 210 100% 50%;
+    --primary-foreground: 0 0% 98%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 43 74% 49%;
+    --accent-foreground: 240 5.9% 10%;
+    
+    /* New Gradients for Light Mode */
+    --gradient-1: #ff9a9e;
+    --gradient-2: #fecfef;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 8%;
+    --card-hover: 240 10% 12%;
+    --border: 240 3.7% 15.9%;
+    --primary: 210 100% 60%;
+    --primary-foreground: 240 5.9% 10%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 43 74% 55%;
+    --accent-foreground: 0 0% 98%;
+
+    /* New Gradients for Dark Mode */
+    --gradient-1: #0f172a;
+    --gradient-2: #312e81;
+    --gradient-3: #581c87;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply text-foreground antialiased transition-colors duration-500 min-h-screen;
+    background-color: theme('colors.background');
+  }
+}
+
+/* Custom Animated Background */
+.animated-bg {
+  background: linear-gradient(-45deg, var(--gradient-1), var(--gradient-2), var(--gradient-3, #a1c4fd), var(--gradient-1));
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+.dark .animated-bg {
+  background: linear-gradient(-45deg, var(--gradient-1), var(--gradient-2), var(--gradient-3), var(--gradient-1));
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  @apply bg-white/40 dark:bg-black/40 backdrop-blur-xl border border-white/20 shadow-[0_8px_32px_0_rgba(31,38,135,0.07)];
+}

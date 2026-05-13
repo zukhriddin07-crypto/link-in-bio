@@ -1,0 +1,77 @@
+{
+  "profile": {
+    "name": "Brend Nomi",
+    "bio": "Tadbirkor | Eksklyuziv parfyumeriya va industrial vositalar",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=300&auto=format&fit=crop"
+  },
+  "categories": [
+    {
+      "title": "Bizning do'konlar",
+      "links": [
+        {
+          "id": "store-1",
+          "title": "Asosiy Do'kon",
+          "url": "https://uzum.uz/uz/shop/drel",
+          "icon": "shopping-bag"
+        },
+        {
+          "id": "store-2",
+          "title": "Parfyumeriya Katalogi",
+          "url": "https://uzum.uz/uz/shop/auren",
+          "icon": "droplet"
+        }
+      ]
+    },
+    {
+      "title": "Ijtimoiy tarmoqlar",
+      "links": [
+        {
+          "id": "social-1",
+          "title": "Instagram sahifamiz",
+          "url": "https://instagram.com",
+          "icon": "instagram"
+        },
+        {
+          "id": "social-2",
+          "title": "Telegram kanalimiz",
+          "url": "https://telegram.org",
+          "icon": "send"
+        }
+      ]
+    },
+    {
+      "title": "Bog'lanish",
+      "links": [
+        {
+          "id": "contact-1",
+          "title": "Mijozlarni qo'llab-quvvatlash",
+          "url": "https://example.com/contact",
+          "icon": "phone"
+        },
+        {
+          "id": "contact-2",
+          "title": "Hamkorlik uchun",
+          "url": "mailto:partner@example.com",
+          "icon": "mail"
+        }
+      ]
+    }
+  ],
+  "socials": [
+    {
+      "id": "s-instagram",
+      "url": "https://instagram.com",
+      "icon": "instagram"
+    },
+    {
+      "id": "s-telegram",
+      "url": "https://telegram.org",
+      "icon": "send"
+    },
+    {
+      "id": "s-youtube",
+      "url": "https://youtube.com",
+      "icon": "youtube"
+    }
+  ]
+}
